@@ -362,5 +362,3 @@ ssh username@192.168.1.100
 | Debug SSH connection | `ssh -vvv username@server-ip` |
 
 ---
-
-**End of guide.**
